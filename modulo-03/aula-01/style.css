@@ -1,0 +1,33 @@
+/* style.css */
+body {
+  background: lab(0% 0 0);
+  font-family: Arial;
+}
+
+.cartao {
+  background: oklab(57.75599999999999% 0.15059 -0.23925);
+}
+
+#titulo {
+  color: hsl(0, 100%, 36%);
+}
+
+.interesses {
+  color: hsl(184, 70%, 38%);
+  background: lch(79.45% 3.36 340.14);
+  font-family: Arial, sans-serif;
+  font-size: 18px;
+  text-align: center;
+}
+
+.Músicas {
+color: hwb(246 3% 20%);
+background: #7c3aed;
+font-family: Georgia, 'Times New Roman', Times, serif;
+font-size: 22px;
+text-align: center;
+
+
+
+
+}
